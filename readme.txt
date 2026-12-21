@@ -2,7 +2,7 @@
 Contributors:      kbat82
 Tags:              block, tweet, twitter, social, embed
 Tested up to:      7.2
-Stable tag:        1.0.6
+Stable tag:        1.0.7
 License:           GPL-2.0-or-later
 License URI:       https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -46,6 +46,9 @@ If you add `data-theme="light"` (or 'dark') anywhere above the block (for exampl
 1. Screenshot 1
 
 == Changelog ==
+
+= 1.0.7 - 2026-12-22 =
+- Security: Fixes an issue where a user who can write posts (Contributor and up) could save tweet data that runs script in an admin's editor on WordPress 7.1 and older. Thanks to [kta1kri](https://github.com/sponsors/kta1kri) for reporting it.
 
 = 1.0.6 - 2026-08-17 =
 - Update block to API version 3 for iframed editor compatibility (props @Michael-Z-Freeman)
